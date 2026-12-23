@@ -82,6 +82,11 @@ button{font:inherit;cursor:pointer;min-height:44px}
 .nav .cta{margin-left:auto;flex:none}
 @media(max-width:379px){.nav{gap:9px;padding:9px 10px}.nav img{width:38px;height:38px}.nav .brand{font-size:.72rem;white-space:normal;max-width:72px;line-height:1.25}.nav .brand small{display:none}.nav .btn{padding:10px 13px;font-size:.84rem}}
 @media(min-width:700px){.nav .cta{margin-left:8px}}
+/* mobile: sem o botao pequeno de WhatsApp da nav (sobrepunha os cards ao rolar) */
+@media(max-width:699px){
+  .nav{right:auto;width:max-content;max-width:calc(100% - 32px)}
+  .nav .cta{display:none}
+}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;
   padding:14px 22px;font-weight:800;font-size:.98rem;min-height:52px;position:relative;overflow:hidden;
   transition:transform .18s ease,box-shadow .18s ease}
